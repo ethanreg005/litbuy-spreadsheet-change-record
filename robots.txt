@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ethanreg005.github.io/litbuy-spreadsheet-change-record/sitemap.xml
